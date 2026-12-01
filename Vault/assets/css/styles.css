@@ -1,0 +1,69 @@
+
+/* Rétrécir la carte affichée */
+#contenaire2 .fr-card {
+	max-width: 300px;
+	margin: 0 auto;
+}
+
+#contenaire2 .fr-card__img img {
+	max-width: 100%;
+	height: auto;
+}
+input[type="text"]{
+            border: 1px solid #000;
+        }
+
+        div#contenaire pre {
+            background-color: #f4f4f4;
+            padding: 10px;
+            border: 1px solid #ddd;
+            overflow-x: auto;
+            max-width: 500px;
+        }
+
+        #contenaire2 .fr-card {
+            max-width: 300px;
+            margin: 0 auto;
+        }
+
+        #contenaire2 .fr-card__img img {
+            max-width: 100%;
+            height: auto;
+        }
+
+       
+        #preview-wrapper {
+           display: flex;
+           
+           
+        }
+
+        #contenaire,
+        #contenaire2 {
+            flex: 1;
+
+        }
+        body{
+            font-family: arial, sans-serif;
+            font-size: 24px;
+        }
+        div#contenaireDeBoutons{
+            display: flex;
+            flex-direction: column;
+            margin-left: 90%;
+            margin-top: -350px;
+            gap: 1rem;
+            background-color:rgba(255, 193, 193, 0.14) ;
+            border: 1px solid rgba(255, 193, 193, 0.14);
+           
+        }
+        input[type="button"], input[type="submit"], button{
+            font-size: 16px;
+            padding: 0.5rem;
+            margin: 0.2rem;
+            cursor: pointer;
+            
+            
+            
+        }
+

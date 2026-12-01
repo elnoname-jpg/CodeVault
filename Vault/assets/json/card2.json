@@ -1,0 +1,86 @@
+[
+  {
+    "titre": "Carte 1",
+    "desc": "Description exemple",
+    "lien": "#",
+    "detail": "Détail",
+    "image": "assets/img/OIP.lWOdmg5viHC0TDfahseu9AHaHa.webp",
+    "alt": "image",
+    "tags": [
+      {
+        "label": "Bleu",
+        "color": "blue"
+      },
+      {
+        "label": "Rouge",
+        "color": "red"
+      }
+    ]
+  },
+  {
+    "titre": "Carte 2",
+    "desc": "Description exemple",
+    "lien": "#",
+    "detail": "Détail",
+    "image": "assets/img/OIP.lWOdmg5viHC0TDfahseu9AHaHa.webp",
+    "alt": "image",
+    "tags": [
+      {
+        "label": "Vert",
+        "color": "green"
+      },
+        {
+            "label": "Orange",
+            "color": "orange"
+        }
+    ]
+  },
+  {
+    "titre": "Carte 3",
+    "desc": "Description exemple",
+    "lien": "#",
+    "detail": "Détail",
+    "image": "assets/img/OIP.lWOdmg5viHC0TDfahseu9AHaHa.webp",
+    "alt": "image",
+    "tags": [
+      {
+        "label": "Rose",
+        "color": "pink"
+      },
+        {
+            "label": "Rouge",
+            "color": "red"
+        }
+    ]
+  },
+  {
+    "titre": "Carte 4",
+    "desc": "Description exemple",
+    "lien": "#",
+    "detail": "Détail",
+    "image": "assets/img/OIP.lWOdmg5viHC0TDfahseu9AHaHa.webp",
+    "alt": "image",
+    "tags": [
+      {
+        "label": "Bleu",
+        "color": "blue"
+      },
+        {
+            "label": "cyan",
+            "color": "cyan"
+        },
+        {
+            "label": "Noir",
+            "color": "black"
+        },
+        {
+            "label": "Orange",
+            "color": "orange"
+        },
+        {
+            "label": "Vert",
+            "color": "green"
+        }
+    ]
+  }
+]

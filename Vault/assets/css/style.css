@@ -1,0 +1,54 @@
+
+
+/* CONTENAIRE DES CARTES */
+#contenaire {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4rem;
+  padding-left: 22rem;
+  padding-right: 22rem;
+  padding-top: 2rem;
+  padding-bottom: 5rem;
+}
+
+/* STYLE DES CARTES */
+.fr-card.fr-enlarge-link {
+  width: 250px;
+  height: auto;
+}
+
+/* BARRE DE RECHERCHE + CHECKBOX */
+.search-and-filters {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* CHECKBOX */
+.tag-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* MESSAGE "AUCUN RESULTAT" */
+.empty-message {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 10rem;
+  font-size: 1.5rem;
+}
+/* TAGS BOUTONS DANS LE FILTRE */
+.tag-filters .fr-tag {
+  cursor: pointer;
+  border: 0;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.85rem;
+}
+/* STYLE DU TAG ACTIF */
+.tag-filters .fr-tag.is-active::before {
+  content: "✓";
+  margin-right: 6px;
+  font-weight: bold;
+}
